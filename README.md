@@ -54,12 +54,12 @@ Atuo no desenvolvimento de aplicações full-stack e mobile, engenharia de dados
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
-| **[Engenheiro de Grade](https://github.com/Mavitu56)** | Parser inteligente de grades curriculares e horários acadêmicos utilizando LLMs (Mistral / Gemma) e técnicas de Prompt Engineering. | `Python` `LLMs` `NLP` |
-| **[Campus Troca](https://github.com/Mavitu56)** | Plataforma de economia circular voltada para estudantes universitários, com aplicativo mobile e landing page. | `Flutter` `Dart` `Next.js` |
-| **[Detecção de Constelações](https://github.com/Mavitu56)** | Treinamento e avaliação comparativa de modelos de visão computacional (YOLOv8, YOLOv10 e Faster R-CNN) para classificação astronômica. | `Python` `PyTorch` `YOLO` |
-| **[Arch Point](https://github.com/Mavitu56)** | Aplicação mobile desenvolvida como base para oficinas práticas de programação com integração em nuvem em tempo real. | `Flutter` `Firebase` |
-
-*(Dica: substitua os links da tabela acima pelas URLs diretas dos seus repositórios públicos correspondentes ou pelos seus 4 repositórios mais relevantes no GitHub).*
+| **[Híbridos em LLMs: Transformers & SSMs](https://github.com/Mavitu56/Hibridos-em-LLMs-Tranformers-SSMs)** | TCC comparando 5 variantes híbridas Mamba-2 (SSM) + Transformer (GQA) em escala controlada (~50M parâmetros ativos) com benchmarks de memória associativa (MQAR), perplexidade e RULER. | `Python` `PyTorch` `Mamba-2` `Transformers` |
+| **[SLMs-CoT (Knowledge Distillation)](https://github.com/Mavitu56/SLMs-CoT)** | Pesquisa científica (BRACIS 2026) investigando Forward KL vs. Reverse KL na destilação de modelos de linguagem com Chain-of-Thought (entropia token-level, calibração ECE e divergência KL). | `Python` `PyTorch` `Qwen2.5` `LLMs` |
+| **[Chat Text-to-SQL (Bússola de Vendas)](https://github.com/Mavitu56/Chat-Text-to-SQL)** | Agente Text-to-SQL com Vanna AI 2.0, FastAPI, Google Gemini (com patch de streaming para `function_call`), ChromaDB, PostgreSQL, autenticação JWT e geração de gráficos. | `Python` `FastAPI` `Vanna AI` `PostgreSQL` |
+| **[BigO Analyser](https://github.com/Mavitu56/BigO)** | Aplicativo mobile para reconhecimento de código pela câmera (Vision Camera + ML Kit) e análise automática de complexidade de algoritmos. | `React Native` `Expo` `TypeScript` |
+| **[Campus Troca (App](https://github.com/Mavitu56/CampusTrocaApp) · [Landing Page)](https://github.com/Mavitu56/CampusTrocaLP)** | Marketplace universitário C2C em rede fechada voltado à economia circular, composto por MVP mobile em Flutter e landing page interativa em Next.js. | `Flutter` `Dart` `Next.js` `Tailwind` |
+| **[BlockSort Benchmark](https://github.com/Mavitu56/BlockSort)** | Implementação em C do algoritmo BlockSort com MinHeap e benchmarking comparativo de trocas e comparações frente a algoritmos clássicos de ordenação. | `C` `Estruturas de Dados` |
 
 ---
 

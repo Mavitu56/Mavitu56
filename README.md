@@ -67,7 +67,7 @@ Atuo no desenvolvimento de aplicações full-stack e mobile, engenharia de dados
 
 <div align="center">
   <a href="https://github.com/Mavitu56">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Mavitu56&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mavitu56&layout=compact&langs_count=8&theme=tokyonight&hide=jupyter%20notebook"/>
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Mavitu56&show_icons=true&theme=tokyonight"/>
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mavitu56&layout=compact&langs_count=8&theme=tokyonight&hide=jupyter%20notebook,html,css"/>
   </a>
 </div>
